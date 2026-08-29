@@ -1,0 +1,6 @@
+*.png
+*.jpg
+*.jpeg
+.pytest_cache/
+_pycache_/
+
