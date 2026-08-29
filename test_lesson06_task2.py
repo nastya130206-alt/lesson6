@@ -170,3 +170,6 @@ def test_switch_between_users(driver):
     print("\n" + "=" * 50)
     print("ТЕСТ УСПЕШНО ЗАВЕРШЕН")
     print("=" * 50)
+
+
+    #коммит для Pull Reguest

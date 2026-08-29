@@ -41,3 +41,10 @@ def test_dynamic_loading(driver):
     driver.save_screenshot(screenshot_path)
     # Можно вывести путь в лог, чтобы было видно, что скриншот действительно создан
     print(f"Скриншот сохранён: {os.path.abspath(screenshot_path)}")
+
+
+
+
+
+
+    #коммит для Pull Reguest
